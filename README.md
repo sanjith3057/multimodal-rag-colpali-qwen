@@ -25,6 +25,6 @@ It handles **text + visuals** (tables, charts, layouts, figures) without any OCR
 
 ## Limitations
 - Free Colab T4: Generation limited to 1–2 pages (VRAM constraints)
-- 2B model: Good for prototyping, but 7B+ better for complex documents
+  
 
 
